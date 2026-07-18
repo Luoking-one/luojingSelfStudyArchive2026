@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#6366F1</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="success">#10B981</color>
+    <color name="danger">#EF4444</color>
+    <color name="ink">#1F2937</color>
+    <color name="muted">#9CA3AF</color>
+    <color name="rule">#E5E7EB</color>
+    <color name="bg1">#FFFFFF</color>
+    <color name="bg2">#F9FAFB</color>
+</resources>
